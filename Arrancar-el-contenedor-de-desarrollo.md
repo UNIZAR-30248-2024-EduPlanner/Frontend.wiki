@@ -16,7 +16,10 @@ El contenedor ahora arrancará.
 **ATENCIÓN**: la primera vez que se arranca puede tardar algunos minutos en terminar de configurarse.
 
 Una vez dentro del contendor, deberíamos ser capaces de abriendo una terminal, ejecutar 
-```
+
+```bash
 $ npm install
 $ npm run dev
-``` y que nuestro proyecto se ejecute en nuestro navegador correctamente.
+``` 
+
+y que nuestro proyecto se ejecute en nuestro navegador correctamente.
