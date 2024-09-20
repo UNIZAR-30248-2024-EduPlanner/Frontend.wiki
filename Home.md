@@ -1,1 +1,2 @@
-Welcome to the Frontend wiki!
+Páginas de esta wiki:
+- Inicialización del proyecto:
