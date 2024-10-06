@@ -9,3 +9,6 @@
 # Código Frontend
 - [¿Cómo añadir una nueva página al Frontend?](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/%C2%BFC%C3%B3mo-a%C3%B1adir-una-nueva-p%C3%A1gina-al-Frontend%3F)
 - [¿Cómo ir de una página a otra?](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/%C2%BFC%C3%B3mo-ir-de-una-p%C3%A1gina-a-otra%3F)
+
+# Backend
+- [Funciones Backend](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Backend)
