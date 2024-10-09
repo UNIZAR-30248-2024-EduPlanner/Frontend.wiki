@@ -71,9 +71,9 @@
 
 # Curso
 
-### register
+### register (en funcionamiento - test ok)
 
-### login
+### login (en funcionamiento - test ok)
 
 ---
 
