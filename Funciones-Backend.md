@@ -1,71 +1,81 @@
 # Organización
 
-### register
-### login
+### register ✅
+### login ✅
 
 ---
 
-### getAllCourses
+### getAllCourses ✅
 * Entrada
 * Salida
   * Devuelve todos los cursos que posee la organización
 
-### createCourse
+### createCourse ✅
 * Entrada
 * Salida
   * Crea el curso dado en la entrada
 
-### eliminateCourse
+### eliminateCourse ✅
 * Entrada
 * Salida
   * Elimina el curso dado en la entrada
 
-### editCourse
+### editCourse ✅
 * Entrada
 * Salida
   * Edita el curso
 
 ---
 
-### getAllStudents
+### getAllStudents ✅
 * Entrada
 * Salida
   * Devuelve todos los alumnos que posee la organización
 
-### createStudent
+### createStudent ✅
 * Entrada
 * Salida
   * Crea el alumno dado en la entrada
 
-### eliminateStudent
+### eliminateStudent ✅
 * Entrada
 * Salida
   * Elimina el alumno dado en la entrada
 
-### editStudent
+### editStudent ✅
 * Entrada
 * Salida
   * Edita el alumno
 ---
-### getAllTeachers
+### getAllTeachers ✅
 * Entrada
 * Salida
   * Devuelve todos los profesores que posee la organización
 
-### createTeacher
+### createTeacher ✅
 * Entrada
 * Salida
   * Crea el profesor dado en la entrada
 
-### eliminateTeacher
+### eliminateTeacher ✅
 * Entrada
 * Salida
   * Elimina el profesor dado en la entrada
 
-### editTeacher
+### editTeacher ✅
 * Entrada
 * Salida
   * Edita el profesor
+
+### getOrganizationIdByNIP ✅
+* Entrada nipOrganización
+* Salida
+  * Da el id de la organización a la que pertenece el nip
+
+### getUserIdByNIP ✅
+* Entrada nipUsuario ^ idOrganización
+* Salida
+   * Da el id del usuario
 
 ---
 
