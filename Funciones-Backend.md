@@ -93,21 +93,31 @@
 ---
 
 ### getAllSubjects ✅
-* Entrada
+* Entrada - courseId
 * Salida
   * Devuelve todas los asignaturas que posee el curso
 
 ### createSubject 🔧
-* Entrada
+* Entrada - subjectName, subjectCode, courseId
 * Salida
   * Crea la asignatura dada en la entrada
 
 ### eliminateSubject 🔧
-* Entrada
+* Entrada - subjectId
 * Salida
   * Elimina la asignatura dada en la entrada
 
 ### editSubject 🔧
-* Entrada
+* Entrada - subjectId
 * Salida
   * Edita la asignatura
+
+### getCourseIdByNIP ✅
+* Entrada - nip
+* Salida
+  * Devuelve un objeto Curso
+
+### getSubjectIdByCode✅
+* Entrada - subject_code
+* Salida
+  * Devuelve un Integer con el id de la Asignatura de codigo dado.
