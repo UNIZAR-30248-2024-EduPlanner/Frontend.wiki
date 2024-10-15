@@ -86,13 +86,13 @@
 
 # Curso
 
-### register 🔧
+### register ✅
 
-### login 🔧
+### login ✅
 
 ---
 
-### getAllSubjects 🔧
+### getAllSubjects ✅
 * Entrada
 * Salida
   * Devuelve todas los asignaturas que posee el curso
