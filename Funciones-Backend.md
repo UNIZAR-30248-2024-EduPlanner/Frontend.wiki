@@ -1,3 +1,8 @@
+
+# ✅ Implementada y probada
+# 🔧 Implementada sin probar
+# ❌ No implementada
+
 # Organización
 
 ### register ✅
@@ -81,28 +86,28 @@
 
 # Curso
 
-### register (en funcionamiento - test ok)
+### register 🔧
 
-### login (en funcionamiento - test ok)
+### login 🔧
 
 ---
 
-### getAllSubjects
+### getAllSubjects 🔧
 * Entrada
 * Salida
   * Devuelve todas los asignaturas que posee el curso
 
-### createSubject
+### createSubject 🔧
 * Entrada
 * Salida
   * Crea la asignatura dada en la entrada
 
-### eliminateSubject
+### eliminateSubject 🔧
 * Entrada
 * Salida
   * Elimina la asignatura dada en la entrada
 
-### editSubject
+### editSubject 🔧
 * Entrada
 * Salida
   * Edita la asignatura
