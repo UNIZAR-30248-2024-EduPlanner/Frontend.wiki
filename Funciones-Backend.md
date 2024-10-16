@@ -131,3 +131,12 @@
 * Entrada - subject_code
 * Salida
   * Devuelve un Integer con el id de la Asignatura de codigo dado.
+
+---
+
+# Estudiantes
+
+### registerArrayStudents
+* Entrada -  array de estudiantes de la forma {name: ..., nip: ..., pass: ..., role: 'student' }
+* Salida
+  * False si no se han insertado, true si se han insertado.
