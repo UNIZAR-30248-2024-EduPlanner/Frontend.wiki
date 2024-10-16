@@ -82,6 +82,16 @@
 * Salida
    * Da el id del usuario
 
+### getOrganizationByNIP ✅
+* Entrada nipOrganización
+* Salida
+  * Da el json de la organizacion
+
+### getAllOrganizations ✅
+* Entrada
+* Salida
+  * Devuelve los JSON de cada organizacion registrada
+
 ---
 
 # Curso
