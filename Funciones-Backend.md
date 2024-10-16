@@ -102,6 +102,12 @@
 
 ---
 
+### registerArrayCourses ✅
+* Entrada - Array de cursos de forma: [ {name: ..., nip: ..., pass: ... }, {...}, ... ] + id de la organización (logeada)
+* Salida
+  * True si cursos insertados correctamente, false caso contrario.
+
+
 ### getAllSubjects ✅
 * Entrada - courseId
 * Salida
@@ -140,3 +146,12 @@
 * Entrada -  array de estudiantes de la forma [ {name: ..., nip: ..., pass: ... }, {...}, ... ]
 * Salida
   * False si no se han insertado, true si se han insertado.
+
+---
+
+# Profesores
+
+### registerArrayTeachers ✅
+* Entrada - Array de profesiores de forma: [ {name: ..., nip: ..., pass: ... }, {...}, ... ] + id de la organización (logeada)
+* Salida
+  * True si profesores insertados correctamente, false caso contrario.
