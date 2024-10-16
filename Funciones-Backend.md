@@ -136,7 +136,7 @@
 
 # Estudiantes
 
-### registerArrayStudents
-* Entrada -  array de estudiantes de la forma {name: ..., nip: ..., pass: ..., role: 'student' }
+### registerArrayStudents 🔧
+* Entrada -  array de estudiantes de la forma {name: ..., nip: ..., pass: ... }
 * Salida
   * False si no se han insertado, true si se han insertado.
