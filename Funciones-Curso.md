@@ -1,3 +1,7 @@
+# ✅ Implementada y probada
+# 🔧 Implementada sin probar
+# ❌ No implementada
+
 # Curso
 
 ### register ✅
@@ -17,17 +21,17 @@
 * Salida
   * Devuelve todas los asignaturas que posee el curso
 
-### createSubject 🔧
+### createSubject ✅
 * Entrada - subjectName, subjectCode, courseId
 * Salida
   * Crea la asignatura dada en la entrada
 
-### eliminateSubject 🔧
+### eliminateSubject ✅
 * Entrada - subjectId
 * Salida
   * Elimina la asignatura dada en la entrada
 
-### editSubject 🔧
+### editSubject ✅
 * Entrada - subjectId
 * Salida
   * Edita la asignatura
