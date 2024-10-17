@@ -16,3 +16,4 @@
 - [Funciones Curso](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Curso)
 - [Funciones Estudiante](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Estudiantes)
 - [Funciones Usuario](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Usuarios)
+- [Funciones Profesor](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Profesor)
