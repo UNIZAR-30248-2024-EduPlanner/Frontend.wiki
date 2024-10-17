@@ -160,7 +160,7 @@
 
 # Usuarios
 
-### registerUser
+### registerUser ✅
 * Entrada - name, nip, pass, role, organization_id
 * Salida
   *  Devuelve tanto 'data' como 'error' para una respuesta consistente.
