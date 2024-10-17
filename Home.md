@@ -13,4 +13,4 @@
 # Backend
 - [Funciones Backend](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Backend)
 - [Funciones Organizacion](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Organizacion)
-- [Funciones Curso)(https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Curso)
+- [Funciones Curso](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Curso)
