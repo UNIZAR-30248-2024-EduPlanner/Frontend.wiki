@@ -22,12 +22,12 @@
 ### eliminateCourse ✅
 * Entrada - courseId
 * Salida
-  * Elimina el curso dado en la entrada
+  * Elimina el curso de Id dado en la entrada. Devuelve un tipo Error si no se ha eliminado correctamente.
 
 ### editCourse ✅
-* Entrada
+* Entrada - courseId, objeto con los datos a modificar, ej: { name:..., organizationId:... } 
 * Salida
-  * Edita el curso
+  * Edita el curso de Id dado en la entrada. Devuelve un tipo Error si no se ha eliminado correctamente.
 
 ---
 
@@ -70,6 +70,8 @@
 * Entrada
 * Salida
   * Edita el profesor
+
+---
 
 ### getOrganizationIdByNIP ✅
 * Entrada nipOrganización
