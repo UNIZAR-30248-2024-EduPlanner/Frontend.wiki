@@ -9,6 +9,28 @@
 
 ---
 
+### getAllCourses ✅
+* Entrada - organizationId 
+* Salida
+  * Devuelve data como un array de cursos de tipo [ {Curso}, ...] si no ha habido ningun problema, y un array vacio [] si, por el contrario, ha habido algun problema; y el error, que será null si no ha habido ningun problema, o un objeto Error si, por el contrario, lo ha habido.
+
+### createCourse ✅
+* Entrada - name, nip, pass, organizationId
+* Salida
+  * Devuelve, si no ha habido ningun problema, data como un tipo Curso, y error como null; si ha habido algun error, devuelve data como null y error como un tipo Error.
+
+### eliminateCourse ✅
+* Entrada - courseId
+* Salida
+  * Elimina el curso dado en la entrada
+
+### editCourse ✅
+* Entrada
+* Salida
+  * Edita el curso
+
+---
+
 ### getAllStudents ✅
 * Entrada
 * Salida
