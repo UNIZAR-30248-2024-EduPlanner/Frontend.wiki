@@ -9,28 +9,6 @@
 
 ---
 
-### getAllCourses ✅
-* Entrada
-* Salida
-  * Devuelve todos los cursos que posee la organización
-
-### createCourse ✅
-* Entrada
-* Salida
-  * Crea el curso dado en la entrada
-
-### eliminateCourse ✅
-* Entrada
-* Salida
-  * Elimina el curso dado en la entrada
-
-### editCourse ✅
-* Entrada
-* Salida
-  * Edita el curso
-
----
-
 ### getAllStudents ✅
 * Entrada
 * Salida
