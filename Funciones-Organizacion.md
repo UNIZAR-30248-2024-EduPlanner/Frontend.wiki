@@ -92,3 +92,8 @@
 * Entrada
 * Salida
   * Devuelve los JSON de cada organizacion registrada
+
+### getOrganizationById ✅
+* Entrada
+* Salida
+  * Devuelve la información de una organización registrada dado su id
