@@ -32,42 +32,42 @@
 ---
 
 ### getAllStudents ✅
-* Entrada
+* Entrada - organizationId
 * Salida
-  * Devuelve todos los alumnos que posee la organización
+  * Devuelve un array de tipo Alumno [ {Alumno}, ... ]
 
 ### createStudent ✅
-* Entrada
+* Entrada - (name, nip, pass, organizationId)
 * Salida
   * Crea el alumno dado en la entrada
 
 ### eliminateStudent ✅
-* Entrada
+* Entrada - studentId
 * Salida
   * Elimina el alumno dado en la entrada
 
 ### editStudent ✅
-* Entrada
+* Entrada - studentId, objeto con los datos a modificar, ej: { name:..., organizationId:... } 
 * Salida
   * Edita el alumno
 ---
 ### getAllTeachers ✅
-* Entrada
+* Entrada - organizationId
 * Salida
-  * Devuelve todos los profesores que posee la organización
+  * Devuelve un array de tipo Profesor [ {Profesor}, ... ]
 
 ### createTeacher ✅
-* Entrada
+* Entrada - (name, nip, pass, organizationId)
 * Salida
   * Crea el profesor dado en la entrada
 
 ### eliminateTeacher ✅
-* Entrada
+* Entrada - teacherId
 * Salida
   * Elimina el profesor dado en la entrada
 
 ### editTeacher ✅
-* Entrada
+* Entrada - teacherId, objeto con los datos a modificar, ej: { name:..., organizationId:... } 
 * Salida
   * Edita el profesor
 
