@@ -20,7 +20,7 @@
   * No hay salida por pantalla, simplemente se ve reflejada la accion en la tabla teachings y los correspondientes cambios.
 
 ### assingArraySubjectsToTeacher ✅
-* Entrada - teacher_nip , array de subject_name ej: ['Matematicas 1', 'Matematicas 2']
+* Entrada - teacher_nip , array de subject_code ej: [85427, '75814]
 * Salida
   * No hay salida por pantalla, simplemente se ve reflejada la accion en la tabla enrollments y los correspondientes cambios.
 
