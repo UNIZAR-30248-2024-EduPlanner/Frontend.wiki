@@ -24,7 +24,7 @@
 * Salida
   * No hay salida por pantalla, simplemente se ve reflejada la accion en la tabla enrollments y los correspondientes cambios.
 
-### getTeacherByNIP
+### getTeacherByNIP ✅
 * Entrada - nip
 * Salida
   * Id del profesor correspondiente.
