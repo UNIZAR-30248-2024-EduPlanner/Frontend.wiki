@@ -19,4 +19,4 @@
 - [Funciones Evento](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Evento)
 - [Funciones Evento Académico](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Evento-Academico)
 - [Funciones Evento Personalizado](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Evento-Personalizado)
-- [Funciones Evento Académico + Personalizado](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Evento-Academico---Personalizado)
+- [Funciones Evento Académico + Personalizado](https://github.com/UNIZAR-30248-2024-EduPlanner/Frontend/wiki/Funciones-Evento-Personalizado---Academico)
