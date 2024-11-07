@@ -2,7 +2,7 @@
 # 🔧 Implementada sin probar
 # ❌ No implementada
 
-Evento Academico
+# Evento Academico
 
 ---
 
