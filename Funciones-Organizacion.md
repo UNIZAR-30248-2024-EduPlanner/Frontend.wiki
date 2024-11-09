@@ -7,94 +7,96 @@
 * Salida
   * Registra una nueva organización, si no ha habido ningún problema devuelve un array vacío en [data], en caso contrario el objeto error es distinto de null y contiene el error ocurrido.
 
-### loginOrganization
----
+### loginOrganization - (id, nip, pass)
+* Entrada - (id, nip, pass)
+* Salida
+  * Loguea una organización existente, si no ha habido ningún problema devuelve un array vacío en [data], en caso contrario el objeto error es distinto de null y contiene el error ocurrido.
 
-### getAllCourses ✅
+### getAllCourses
 * Entrada - organizationId 
 * Salida
   * Devuelve data como un array de cursos de tipo [ {Curso}, ...] si no ha habido ningun problema, y un array vacio [] si, por el contrario, ha habido algun problema; y el error, que será null si no ha habido ningun problema, o un objeto Error si, por el contrario, lo ha habido.
 
-### createCourse ✅
+### createCourse
 * Entrada - name, nip, pass, organizationId
 * Salida
   * Devuelve, si no ha habido ningun problema, data como un tipo Curso, y error como null; si ha habido algun error, devuelve data como null y error como un tipo Error.
 
-### eliminateCourse ✅
+### eliminateCourse
 * Entrada - courseId
 * Salida
   * Elimina el curso de Id dado en la entrada. Devuelve un tipo Error si no se ha eliminado correctamente.
 
-### editCourse ✅
+### editCourse
 * Entrada - courseId, objeto con los datos a modificar, ej: { name:..., organizationId:... } 
 * Salida
   * Edita el curso de Id dado en la entrada. Devuelve un tipo Error si no se ha eliminado correctamente.
 
 ---
 
-### getAllStudents ✅
+### getAllStudents
 * Entrada - organizationId
 * Salida
   * Devuelve un array de tipo Alumno [ {Alumno}, ... ]
 
-### createStudent ✅
+### createStudent
 * Entrada - (name, nip, pass, organizationId)
 * Salida
   * Crea el alumno dado en la entrada
 
-### eliminateStudent ✅
+### eliminateStudent
 * Entrada - studentId
 * Salida
   * Elimina el alumno dado en la entrada
 
-### editStudent ✅
+### editStudent
 * Entrada - studentId, objeto con los datos a modificar, ej: { name:..., organizationId:... } 
 * Salida
   * Edita el alumno
 ---
-### getAllTeachers ✅
+### getAllTeachers
 * Entrada - organizationId
 * Salida
   * Devuelve un array de tipo Profesor [ {Profesor}, ... ]
 
-### createTeacher ✅
+### createTeacher
 * Entrada - (name, nip, pass, organizationId)
 * Salida
   * Crea el profesor dado en la entrada
 
-### eliminateTeacher ✅
+### eliminateTeacher
 * Entrada - teacherId
 * Salida
   * Elimina el profesor dado en la entrada
 
-### editTeacher ✅
+### editTeacher
 * Entrada - teacherId, objeto con los datos a modificar, ej: { name:..., organizationId:... } 
 * Salida
   * Edita el profesor
 
 ---
 
-### getOrganizationIdByNIP ✅
+### getOrganizationIdByNIP
 * Entrada nipOrganización
 * Salida
   * Da el id de la organización a la que pertenece el nip
 
-### getUserIdByNIP ✅
+### getUserIdByNIP
 * Entrada nipUsuario ^ idOrganización
 * Salida
    * Da el id del usuario
 
-### getOrganizationByNIP ✅
+### getOrganizationByNIP
 * Entrada nipOrganización
 * Salida
   * Da el json de la organizacion
 
-### getAllOrganizations ✅
+### getAllOrganizations
 * Entrada
 * Salida
   * Devuelve los JSON de cada organizacion registrada
 
-### getOrganizationById ✅
+### getOrganizationById
 * Entrada
 * Salida
   * Devuelve la información de una organización registrada dado su id
