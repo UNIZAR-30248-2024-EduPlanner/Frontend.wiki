@@ -9,7 +9,7 @@
 * Salida
   * True si profesores insertados correctamente, false caso contrario.
 
-### getSubjectsByTeacherId 🔧
+### getSubjectsByTeacherId ✅
 * Entrada - id de un teacher
 * Salida
   * Array de asignaturas de la forma [ {name:..., subject_code:..., course_id:...},{...},...]
@@ -17,12 +17,22 @@
 ### assignTeacher ✅
 * Entrada - teacher_nip, subject_name
 * Salida
-  * No hay salida por pantalla, simplemente se ve reflejada la accion en la tabla teachings y los correspondientes cambios.
+  * Objeto de tipo Teachings con la asignatura asignada al profesor. Ej: { teacher_id: x, subject_id: y }
+
+### unassignaTeacher ✅
+* Entrada - teacher_nip, subject_name
+* Salida
+  * Objeto de tipo Teachings con la asignatura desasignada al profesor. Ej: { teacher_id: x, subject_id: y }
 
 ### assingArraySubjectsToTeacher ✅
-* Entrada - teacher_nip , array de subject_code ej: [85427, '75814]
+* Entrada - teacher_nip , array de subject_code ej: [85427, 75814]
 * Salida
-  * No hay salida por pantalla, simplemente se ve reflejada la accion en la tabla enrollments y los correspondientes cambios.
+  * Tantos objetos de tipo Teachings como asignaturas asignadas al profesor. Ej: { teacher_id: x, subject_id: y }
+
+### unassingArraySubjectsToTeacher ✅
+* Entrada - teacher_nip , array de subject_code ej: [85427, 75814]
+* Salida
+  * Tantos objetos de tipo Teachings como asignaturas desasignadas al profesor. Ej: { teacher_id: x, subject_id: y }
 
 ### getTeacherByNIP ✅
 * Entrada - nip
