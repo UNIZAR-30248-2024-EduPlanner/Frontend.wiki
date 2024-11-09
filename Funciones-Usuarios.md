@@ -24,7 +24,7 @@
 * Salida
   *  Devuelve en el objeto [data] la información relativa a un usuario en caso de éxito, en caso contrario devuelve la traza en el objeto [error].
 
-### getUserInfoByNIP
+### getUserInfoById
 * Entrada - (id)
 * Salida
   *  Devuelve en el objeto [data] la información relativa a un usuario en caso de éxito, en caso contrario devuelve la traza en el objeto [error].
