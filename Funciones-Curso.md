@@ -1,8 +1,16 @@
 # Curso
 
-### register
+### Todas las funciones se encuentran implementadas y probadas
 
-### login
+### registerCourse
+* Entrada - (name, nip, pass, organization_id)
+* Salida
+  * Devuelve un array vacío si el registro se completó correctamente, en caso contrario se muestra el error en el objeto [Error].
+
+### loginCourse
+* Entrada - (nip, pass)
+* Salida
+  * Devuelve true si el login se completó correctamente, en caso contrario se muestra el error en el objeto [Error].
 
 ---
 
@@ -10,7 +18,6 @@
 * Entrada - Array de cursos de forma: [ {name: ..., nip: ..., pass: ... }, {...}, ... ] + id de la organización (logeada)
 * Salida
   * True si cursos insertados correctamente, false caso contrario.
-
 
 ### getAllSubjects
 * Entrada - courseId
