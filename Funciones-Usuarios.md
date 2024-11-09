@@ -1,7 +1,3 @@
-# ✅ Implementada y probada
-# 🔧 Implementada sin probar
-# ❌ No implementada
-
 # Usuarios
 
 ### registerUser ✅
