@@ -1,12 +1,10 @@
-# ✅ Implementada y probada
-# 🔧 Implementada sin probar
-# ❌ No implementada
-
 # Evento
+
+### Todas las funciones se encuentran implementadas y probadas
 
 ---
 
-### getAllEventsForUser ✅
+### getAllEventsForUser
 * Entrada - userId
 * Salida
   * Lista con los eventos del usuario con id dado de la forma [ Evento1, Evento2 ]. Pudiendo ser estos tanto académicos como personalizados como la mezcla de ambos. Ambos eventos tienen los mismos campos. Los campos que no tiene un evento academico, aparencen como null y viceversa. Ej: 
