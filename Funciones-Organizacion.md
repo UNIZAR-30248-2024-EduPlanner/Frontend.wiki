@@ -78,20 +78,20 @@
 
 ---
 
-### getOrganizationIdByNIP
-* Entrada nipOrganización
+### getOrganizationIdByName
+* Entrada - name
 * Salida
-  * Da el id de la organización a la que pertenece el nip
+  * Da el id de la organización a la que pertenece el nombre
 
 ### getUserIdByNIP
-* Entrada nipUsuario ^ idOrganización
+* Entrada - (nipUsuario, idOrganización)
 * Salida
    * Da el id del usuario
 
-### getOrganizationByNIP
-* Entrada nipOrganización
+### getUserInfoByNIP
+* Entrada - (name, organizationId)
 * Salida
-  * Da el json de la organizacion
+  * Devuelve, si el usuario existe, toda la información relativa a él
 
 ### getAllOrganizations
 * Entrada
