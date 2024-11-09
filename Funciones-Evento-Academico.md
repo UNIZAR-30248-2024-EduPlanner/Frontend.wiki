@@ -1,32 +1,30 @@
-# ✅ Implementada y probada
-# 🔧 Implementada sin probar
-# ❌ No implementada
-
 # Evento Academico
+
+### Todas las funciones se encuentran implementadas y probadas
 
 ---
 
-### createAcademicEventAndPublish ✅
+### createAcademicEventAndPublish
 * Entrada - Elementos de un academicEvent de la forma: name, startingDate, endDate, groupName, periodicity, description, type, place, startTime, endTime, subjectId
 * Salida 
  * Devuelve el evento creado, añade en la bbdd el evento a la tabla academic_event, además de su referencia a la tabla custom_academic_event
 
-### createAcademicEvent ✅
+### createAcademicEvent
 * Entrada - Elementos de un academicEvent de la forma: name, startingDate, endDate, groupName, periodicity, description, type, place, startTime, endTime, subjectId
 * Salida
  * Devuelve el evento creado, añade en la bbdd el evento a la tabla academic_event
 
-### editAcademicEvent ✅
+### editAcademicEvent
 * Entrada - id del evento a editar + campos a editar. Ej: id:1, {name: Editado}
 * Salida
  * Devuelve el evento editado, edita en la bbdd el evento de id dado
 
-### deleteAcademicEvent ✅
+### deleteAcademicEvent
 * Entrada - id del evento a eliminar.
 * Salida
  * No devuelve nada, eliminar el evento de id dado de la bbdd
 
-### getAcademicEventsBySubject ✅
+### getAcademicEventsBySubject
 * Entrada - id de la asignatura a consultar
 * Salida - 
  * Devuelve una lista con los eventos de dicha asignatura. Ej: 
