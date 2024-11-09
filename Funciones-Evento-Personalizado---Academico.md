@@ -17,7 +17,7 @@
 * Salida
   * Lista de objetos de tipo AcademicEvent cuya relacion con CustomAcademicEvent esta visible para el usuario de id dado
 
-###deleteCustomAcademicEvent
+### deleteCustomAcademicEvent
 * Entrada - userId, eventId
 * Salida
   * No devuelve nada. Solo elimina la fila de la BBDD.
