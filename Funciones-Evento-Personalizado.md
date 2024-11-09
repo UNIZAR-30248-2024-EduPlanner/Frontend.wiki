@@ -1,12 +1,10 @@
-# ✅ Implementada y probada
-# 🔧 Implementada sin probar
-# ❌ No implementada
-
 # Evento Personalizado
+
+### Todas las funciones se encuentran implementadas y probadas
 
 ---
 
-### createCustomEvent ✅
+### createCustomEvent
 * Entrada - name, description, groupName, date, startTime, endTime, userId
 * Salida
   * El evento creado. Ej: [
@@ -22,17 +20,17 @@
   }
 ]
 
-### editCustomEvent ✅
+### editCustomEvent
 * Entrada - eventId, updates. updates de la forma: { name: 'Evento Test Editado', description: 'Descripción editada' }
 * Salida
   * El evento editado.
 
-### deleteCustomEvent ✅
+### deleteCustomEvent
 * Entrada - eventId
 * Salida
   * No devuelve nada por consola. Solo elimina el evento de la BBDD.
 
-### getCustomEventsByUser ✅
+### getCustomEventsByUser
 * Entrada - userId
 * Salida
   * Devuelve una lista de eventos de userId dado. Ej: [
