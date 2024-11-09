@@ -1,6 +1,6 @@
 # Vacaciones
 
-Todas las funciones están testeadas e implementadas
+## Todas las funciones están testeadas e implementadas
 
 ---
 
