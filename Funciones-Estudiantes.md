@@ -1,8 +1,6 @@
-# ✅ Implementada y probada
-# 🔧 Implementada sin probar
-# ❌ No implementada
-
 # Estudiantes
+
+### Todas las funciones se encuentran implementadas y probadas
 
 ### registerArrayStudents ✅
 * Entrada -  array de estudiantes de la forma [ {name: ..., nip: ..., pass: ... }, {...}, ... ]
