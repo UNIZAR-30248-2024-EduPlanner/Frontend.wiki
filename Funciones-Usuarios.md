@@ -1,6 +1,8 @@
 # Usuarios
 
-### registerUser ✅
+### Todas las funciones se encuentran implementadas y probadas
+
+### registerUser
 * Entrada - name, nip, pass, role, organization_id
 * Salida
   *  Devuelve tanto 'data' como 'error' para una respuesta consistente.
