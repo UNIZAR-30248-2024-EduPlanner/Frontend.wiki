@@ -2,9 +2,12 @@
 
 ### Todas las funciones se encuentran implementadas y probadas
 
-### register ✅
-### login ✅
+### registerOrganization
+* Entrada - (name, nip, pass)
+* Salida
+  * Registra una nueva organización, si no ha habido ningún problema devuelve un array vacío en [data], en caso contrario el objeto error es distinto de null y contiene el error ocurrido.
 
+### loginOrganization
 ---
 
 ### getAllCourses ✅
