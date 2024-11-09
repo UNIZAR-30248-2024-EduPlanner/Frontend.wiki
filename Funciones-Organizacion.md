@@ -1,6 +1,6 @@
-# ✅ Implementada y probada
-
 # Organización
+
+### Todas las funciones se encuentran implementadas y probadas
 
 ### register ✅
 ### login ✅
