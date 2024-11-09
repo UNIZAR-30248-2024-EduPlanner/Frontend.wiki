@@ -1,40 +1,38 @@
-# ✅ Implementada y probada
-# 🔧 Implementada sin probar
-# ❌ No implementada
-
 # Profesores
 
-### registerArrayTeachers ✅
+### Todas las funciones se encuentran implementadas y probadas
+
+### registerArrayTeachers
 * Entrada - Array de profesiores de forma: [ {name: ..., nip: ..., pass: ... }, {...}, ... ] + id de la organización (logeada)
 * Salida
   * True si profesores insertados correctamente, false caso contrario.
 
-### getSubjectsByTeacherId ✅
+### getSubjectsByTeacherId
 * Entrada - id de un teacher
 * Salida
   * Array de asignaturas de la forma [ {name:..., subject_code:..., course_id:...},{...},...]
 
-### assignTeacher ✅
+### assignSubjectToTeacher
 * Entrada - teacher_nip, subject_name
 * Salida
-  * Objeto de tipo Teachings con la asignatura asignada al profesor. Ej: { teacher_id: x, subject_id: y }
+  * Objeto de tipo Teachings con la asignatura asignada al profesor. Ej: { teacher_id: x, subject_id: y } Si se crean eventos académicos antes de que el usuario profesor se relacione con la asignatura, se cargará en su tabla personalizada los eventos relativos a esa asignatura.
 
-### unassignaTeacher ✅
+### unassignSubjectFromTeacher
 * Entrada - teacher_nip, subject_name
 * Salida
-  * Objeto de tipo Teachings con la asignatura desasignada al profesor. Ej: { teacher_id: x, subject_id: y }
+  * Objeto de tipo Teachings con la asignatura desasignada al profesor. Ej: { teacher_id: x, subject_id: y } Se eliminarán de la tabla de eventos personalizados todo lo relacionado con la asigantura {subject_name}
 
-### assingArraySubjectsToTeacher ✅
+### assingArraySubjectsToTeacher
 * Entrada - teacher_nip , array de subject_code ej: [85427, 75814]
 * Salida
   * Tantos objetos de tipo Teachings como asignaturas asignadas al profesor. Ej: { teacher_id: x, subject_id: y }
 
-### unassingArraySubjectsToTeacher ✅
+### unassingArraySubjectsToTeacher
 * Entrada - teacher_nip , array de subject_code ej: [85427, 75814]
 * Salida
   * Tantos objetos de tipo Teachings como asignaturas desasignadas al profesor. Ej: { teacher_id: x, subject_id: y }
 
-### getTeacherByNIP ✅
+### getTeacherByNIP
 * Entrada - nip
 * Salida
   * Id del profesor correspondiente.
