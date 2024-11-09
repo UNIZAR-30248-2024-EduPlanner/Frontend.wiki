@@ -2,37 +2,37 @@
 
 ### Todas las funciones se encuentran implementadas y probadas
 
-### registerArrayStudents ✅
+### registerArrayStudents
 * Entrada -  array de estudiantes de la forma [ {name: ..., nip: ..., pass: ... }, {...}, ... ]
 * Salida
   * False si no se han insertado, true si se han insertado.
 
-### getSubjectsByStudentId ✅
+### getSubjectsByStudentId
 * Entrada - id de un student
 * Salida
   * Array de asignaturas de la forma [ {name:..., subject_code:..., course_id:...},{...},...]
 
-### matriculateStudent ✅
+### matriculateStudent
 * Entrada - student_nip, subject_code
 * Salida
   * Objeto de tipo Enrollment con la asignatura matriculada. Ej: { student_id: x, subject_id: y }
 
-### unenrollStudent ✅
+### unenrollStudent
 * Entrada - student_nip, subject_code
 * Salida
   * Objeto de tipo Enrollment con la asignatura desmatriculada. Ej: { student_id: x, subject_id: y }
 
-### matriculateStudentOnMultipleSubjects ✅
+### matriculateStudentOnMultipleSubjects
 * Entrada - student_nip, array de subject_code ej: ['20001', '20002']
 * Salida
   * Tantos objetos de tipo Enrollment como asignaturas matriculadas. Ej: { student_id: x, subject_id: y }
 
-### unenrollStudentFromMultipleSubject ✅
+### unenrollStudentFromMultipleSubject
 * Entrada - student_nip, array de subject_code ej: ['20001', '20002']
 * Salida
   * Tantos objetos de tipo Enrollment como asignaturas desmatriculadas. Ej: { student_id: x, subject_id: y }
 
-### getStudentIdByNIP ✅
+### getStudentIdByNIP
 * Entrada - nip
 * Salida
   * Id del estudiante correspondiente.
