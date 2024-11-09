@@ -56,7 +56,7 @@
   }
 ]
 
-### getCustomEventById ✅
+### getCustomEventById
 * Entrada - eventID
 * Salida
   * Objecto de tipo Evento de id dado.
