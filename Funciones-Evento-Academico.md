@@ -40,3 +40,8 @@
       subject_id: 12,
       type: 'Académico',
       place: 'Clase A'}]
+
+### getAcademicEventsByType
+* Entrada - Un string con el tipo de evento. Los tipos de evento se guardan en un Enum y pueden ser (Clase Magistral, Problemas, Practicas, Entrega, Examen)
+* Salida
+  * Devuelve una lista de objetos de tipo academicEvent con los eventos que sean del tipo introducido.
