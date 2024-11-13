@@ -5,14 +5,14 @@
 ---
 
 ### createCustomEvent
-* Entrada - name, description, groupName, date, startTime, endTime, userId
+* Entrada - name, description, place, date, startTime, endTime, userId
 * Salida
   * El evento creado. Ej: [
   {
     id: 21,
     name: 'Evento Test',
     description: 'Descripción del evento',
-    group_name: 'Grupo Test',
+    place: 'Gym',
     date: '2021-12-02',
     start_time: '10:00:00',
     end_time: '12:00:00',
