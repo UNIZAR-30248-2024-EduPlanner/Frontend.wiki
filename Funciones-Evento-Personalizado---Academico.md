@@ -25,7 +25,7 @@
 ### getVisibleAcademicEventsForUser
 * Entrada - userId
 * Salida
-  * Lista de objetos de tipo CustomAcademicEvent visibles para el usuario de id dado
+  * Lista de ids de los eventos del usuario dado y que están visibles.
 
 ### getFullNonVisibleAcademicEventsForUser
 * Entrada - userId
@@ -35,7 +35,7 @@
 ### getNonVisibleAcademicEventsForUser
 * Entrada - userId
 * Salida
-  * Lista de objetos de tipo CustomAcademicEvent no visibles para el usuario de id dado
+  * Lista de ids de los eventos del usuario dado y que están visibles.
 
 ### getFullVisibleAcademicEventsForUserByType
 * Entrada - userId, type. Type es un tipo de academicEvent recogido en un enumerado con las siguientes posibilidades: Clase Magistral, Practicas, Problemas, Entrega, Examen.
