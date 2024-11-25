@@ -10,7 +10,7 @@
 ### getSubjectsByTeacherId
 * Entrada - id de un teacher
 * Salida
-  * Array de asignaturas de la forma [ {name:..., subject_code:..., course_id:...},{...},...]
+  * Array de asignaturas de la forma [ {id:...,name:..., subject_code:..., course_id:...},{...},...]
 
 ### assignSubjectToTeacher
 * Entrada - teacher_nip, subject_name
