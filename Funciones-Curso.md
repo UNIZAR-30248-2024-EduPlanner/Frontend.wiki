@@ -48,3 +48,8 @@
 * Entrada - subject_code
 * Salida
   * Devuelve un Integer con el id de la Asignatura de codigo dado.
+
+### getSubjectById
+* Entrada - subjectId
+* Salida
+  * Devuelve un objeto de tipo Subject{id:..., name:..., subject_code:...,course_id:...}
