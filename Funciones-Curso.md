@@ -53,3 +53,23 @@
 * Entrada - subjectId
 * Salida
   * Devuelve un objeto de tipo Subject{id:..., name:..., subject_code:...,course_id:...}
+
+### assignSubjectToStudent
+* Entrada - nip, subjectCode, organization_id
+* Salida
+  * Devuelve un objeto de tipo Enrollment { student_id: 2346, subject_id: 778 } 
+
+### assignSubjectToTeacher
+* Entrada - nip, subjectCode, organization_id
+* Salida
+  * Devuelve un objeto de tipo Teaching { teacher_id: 2346, subject_id: 778 } 
+
+### assignSubjectToStudents
+* Entrada - nips, subjectCode, organization_id
+* Salida
+  * Devuelve una lista de objetos de tipo Enrollment [{ student_id: 2346, subject_id: 778 }}
+
+### assignSubjectToTeachers
+* Entrada - nips, subjectCode, organization_id
+* Salida
+  * Devuelve una lista de objetos de tipo Teachings [ { teacher_id: 2346, subject_id: 778 } ]
