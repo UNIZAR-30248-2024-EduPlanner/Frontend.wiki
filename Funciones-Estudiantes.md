@@ -36,3 +36,13 @@
 * Entrada - nip
 * Salida
   * Id del estudiante correspondiente.
+
+### getStudentsBySubject
+* Entrada - subject_id
+* Salida
+  * lista de Users de la forma [ {id: ..., name: ..., nip: ..., pass: ..., role: 'student', orgId: ...}, {...}, ... ]
+
+### getSubjectsInfoByStudent
+* Entrada - student_id
+* Salida
+  * lista de Subjects de la forma [ {id: ..., name: ..., subject_code: ..., course_id: ... }, {...} ... ]
