@@ -36,3 +36,18 @@
 * Entrada - nip
 * Salida
   * Id del profesor correspondiente.
+
+### letTeacherAssociateStudentToSubject
+* Entrada - teacherNip, studentNip, subject_code
+* Salida
+  * Objeto de tipo Enrollment {student_id:..., subject_id:...}
+
+### letTeacherUnAssociateStudentFromSubject
+* Entrada - teacherNip, studentNip, subject_code
+* Salida
+   * Objeto de tipo Enrollment {student_id:..., subject_id:...}
+
+### getStudentsAssignedToSubject
+* Entrada - teacherNip, subject_code
+* Salida
+  * Lista de ids de los estudiantes matriculados en esa asignatura: [ {id:...} {...} ... ]
