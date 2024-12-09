@@ -37,10 +37,25 @@
 * Salida
   * Id del profesor correspondiente.
 
+### getTeacherById
+* Entrada - id
+* Salida
+  * Objeto de tipo User. Ej: {id:..., name:..., pass:..., role: teacher, organization_id:... }
+
+### getTeachersBySubjectCode
+* Entrada - subject_code
+* Salida
+  * Lista de objetos de tipo User. Ej: [ {id:..., name:..., pass:..., role: teacher, organization_id:... }, {...}, ...]
+
 ### letTeacherAssociateStudentToSubject
 * Entrada - teacherNip, studentNip, subject_code
 * Salida
   * Objeto de tipo Enrollment {student_id:..., subject_id:...}
+
+### letTeacherAssociateArrayStudentsToSubject
+* Entrada - teacherNip, studentsNip: Ej [111111, 222222], subject_code
+* Salida
+  * Objetos de tipo Enrollment [{student_id:..., subject_id:...}, {...}, ...}
 
 ### letTeacherUnAssociateStudentFromSubject
 * Entrada - teacherNip, studentNip, subject_code
