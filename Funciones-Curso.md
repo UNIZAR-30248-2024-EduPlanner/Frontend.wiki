@@ -25,7 +25,7 @@
   * Devuelve todas los asignaturas que posee el curso
 
 ### createSubject
-* Entrada - subjectName, subjectCode, courseId
+* Entrada - subjectName, subjectCode, courseId, color
 * Salida
   * Crea la asignatura dada en la entrada
 
@@ -52,7 +52,7 @@
 ### getSubjectById
 * Entrada - subjectId
 * Salida
-  * Devuelve un objeto de tipo Subject{id:..., name:..., subject_code:...,course_id:...}
+  * Devuelve un objeto de tipo Subject{id:..., name:..., subject_code:...,course_id:..., color:...}
 
 ### assignSubjectToStudent
 * Entrada - nip, subjectCode, organization_id
